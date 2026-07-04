@@ -1,10 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { useEffect, useState } from "react";
 import { Menu, Moon, Sun, X } from "lucide-react";
-import { navItems } from "@/lib/site";
+import { consultationHref, navItems } from "@/lib/site";
 import { Button } from "@/components/ui/button";
 
 export function Navbar() {
@@ -29,13 +28,14 @@ export function Navbar() {
     <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/82 backdrop-blur-xl dark:border-white/10 dark:bg-charcoal/82">
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6" aria-label="Primary navigation">
         <Link href="/" className="focus-ring flex items-center rounded-full" aria-label="Rashmi Shrestha home">
-          <Image
-            src="/Rashmi logo_20260703_124254_0000 (1).png"
-            alt="Rashmi Shrestha logo"
-            width={148}
-            height={56}
-            priority
-            className="h-14 w-auto object-contain"
+          <video
+            src="/rashmi-logo.mp4"
+            className="h-14 w-auto rounded-full object-contain"
+            autoPlay
+            muted
+            loop
+            playsInline
+            aria-label="Rashmi Shrestha logo"
           />
         </Link>
 
@@ -60,7 +60,7 @@ export function Navbar() {
           >
             {dark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </button>
-          <Button href="/contact">Book Consultation</Button>
+          <Button href={consultationHref}>Book Consultation</Button>
         </div>
 
         <button
@@ -94,7 +94,7 @@ export function Navbar() {
             >
               {dark ? "Light Mode" : "Dark Mode"}
             </button>
-            <Button href="/contact" className="mt-2 w-full">
+            <Button href={consultationHref} className="mt-2 w-full">
               Book Consultation
             </Button>
           </div>

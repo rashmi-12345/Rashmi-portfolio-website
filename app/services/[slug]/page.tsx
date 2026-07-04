@@ -4,7 +4,7 @@ import { CheckCircle2 } from "lucide-react";
 import { ServiceCard } from "@/components/cards/service-card";
 import { Button } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
-import { services } from "@/lib/site";
+import { consultationHref, services } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -37,7 +37,7 @@ export default async function ServiceDetailPage({ params }: Props) {
           <span className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-electric/10 text-electric"><Icon className="h-8 w-8" /></span>
           <h1 className="mt-6 text-4xl font-black tracking-tight text-ink dark:text-white sm:text-6xl">{service.title}</h1>
           <p className="mt-6 text-lg leading-8 text-slate-600 dark:text-slate-300">{service.description}</p>
-          <Button href="/contact" className="mt-8">Book Consultation</Button>
+          <Button href={consultationHref} className="mt-8">Book Consultation</Button>
         </div>
       </Section>
 

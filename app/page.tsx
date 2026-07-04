@@ -8,7 +8,7 @@ import { Testimonials } from "@/components/home/testimonials";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/animated";
 import { Section } from "@/components/ui/section";
-import { expertise, posts, reasons, services } from "@/lib/site";
+import { consultationHref, expertise, posts, reasons, services } from "@/lib/site";
 
 export default function Home() {
   return (
@@ -100,7 +100,7 @@ export default function Home() {
                 ))}
               </div>
             </div>
-            <Link href="/contact" className="focus-ring rounded-full bg-white px-6 py-3 text-center font-bold text-indigoDeep transition hover:shadow-premium">
+            <Link href={consultationHref} className="focus-ring rounded-full bg-white px-6 py-3 text-center font-bold text-indigoDeep transition hover:shadow-premium">
               Book Consultation
             </Link>
           </div>

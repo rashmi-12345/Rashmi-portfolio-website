@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Award, Compass, HeartHandshake, Lightbulb } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
+import { consultationHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
@@ -30,7 +31,7 @@ export default function AboutPage() {
             <p className="mt-6 text-lg leading-8 text-slate-600 dark:text-slate-300">
               Rashmi Shrestha helps businesses in Nepal and beyond use AI to sharpen strategy, automate repetitive work, create better content, and turn marketing activity into measurable growth.
             </p>
-            <Button href="/contact" className="mt-8">Book Consultation</Button>
+            <Button href={consultationHref} className="mt-8">Book Consultation</Button>
           </div>
         </div>
       </Section>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, BrainCircuit, Sparkles, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { MotionDiv } from "@/components/ui/animated";
+import { consultationHref } from "@/lib/site";
 
 export function Hero() {
   return (
@@ -19,7 +20,7 @@ export function Hero() {
             I help businesses automate marketing, generate quality leads, optimize campaigns, and scale using AI-powered strategies.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button href="/contact">Book Consultation</Button>
+            <Button href={consultationHref}>Book Consultation</Button>
             <Button href="/services" variant="secondary">Explore Services</Button>
           </div>
         </div>
@@ -43,7 +44,7 @@ export function Hero() {
           ].map(({ Icon, label, className }) => (
             <Link
               key={label}
-              href="/contact"
+              href={consultationHref}
               className={`glass absolute ${className} animate-float rounded-[8px] px-4 py-3 text-sm font-bold text-ink transition hover:-translate-y-1 dark:text-white`}
             >
               <span className="flex items-center gap-2">

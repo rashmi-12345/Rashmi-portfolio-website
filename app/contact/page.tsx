@@ -52,7 +52,9 @@ export default async function ContactPage({
               </div>
             </div>
           </div>
-          <ContactForm />
+          <div className="scroll-mt-28">
+            <ContactForm />
+          </div>
         </div>
       </Section>
 

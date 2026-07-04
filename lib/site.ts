@@ -33,6 +33,8 @@ export const navItems = [
   { label: "Contact", href: "/contact" }
 ];
 
+export const consultationHref = "/contact#consultation-form";
+
 export const expertise = [
   { label: "AI Marketing Strategy", value: "25+", note: "growth roadmaps" },
   { label: "Marketing Automation", value: "40+", note: "workflows planned" },
